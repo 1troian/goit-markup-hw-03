@@ -10,22 +10,13 @@
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
+  margin-bottom: 8px;
 }
 .features-descr {
-  font-weight: 400;
-  color: #434455;
-  width: ((100% - 24 * 3) / 4);
 }
 
-.sr-only {
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  border: 0;
-  padding: 0;
-  clip: rect(0 0 0 0);
-  clip-path: inset(100%);
-  margin: -1px;
+.features-text {
+  font-weight: 400;
+  color: #434455;
+  width: calc((100% - 24 * 3) / 4);
 }

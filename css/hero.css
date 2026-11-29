@@ -17,6 +17,7 @@
   min-width: 169px;
   height: 56px;
   margin-top: 48px;
+  border: none;
 }
 
 .hero-btn:hover,
