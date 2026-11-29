@@ -1,5 +1,7 @@
 .footer {
   background: #2e2f42;
+
+  padding: 100px 0;
 }
 
 .logo-footer {
@@ -15,4 +17,6 @@
 .info-footer {
   font-weight: 400;
   color: #f4f4fd;
+  margin-top: 16px;
+  max-width: 264px;
 }

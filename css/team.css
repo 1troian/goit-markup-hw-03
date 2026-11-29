@@ -1,7 +1,12 @@
 .team {
+  padding: 120px 0;
   background-color: #f4f4fd;
 }
-
+.list-team {
+  display: flex;
+  gap: 24px;
+  border-radius: 0 0 4px 4px;
+}
 .team-text {
   font-weight: 700;
   font-size: 36px;
@@ -9,6 +14,8 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+  margin-bottom: 72px;
+  border-radius: 0 0 4px 4px;
 }
 
 .team-main {
@@ -28,4 +35,10 @@
 
 .team-item {
   background: #fff;
+  border-radius: 0 0 4px 4px;
+  width: calc((100% - 24px * 3) / 4);
+}
+
+.card-content {
+  padding: 32px 16px;
 }

@@ -1,3 +1,10 @@
+.features {
+  padding: 120px 0;
+}
+.list-features {
+  display: flex;
+  gap: 24px;
+}
 .features-main {
   font-weight: 500;
   font-size: 20px;
@@ -7,4 +14,18 @@
 .features-descr {
   font-weight: 400;
   color: #434455;
+  width: ((100% - 24 * 3) / 4);
+}
+
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(100%);
+  margin: -1px;
 }
